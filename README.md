@@ -71,6 +71,6 @@ Dataset: Netflix Movies and TV Shows
 
 - LinkedIn: https://www.linkedin.com/in/pradhansuresh/
 - GitHub: https://github.com/pradhan-suresh
-
+- Dash Board:https://github.com/pradhan-suresh/Netflix-Data-analysis/blob/main/Screenshot%202026-12-11%20174710.png
 ---
 ⭐ If you find this project useful, consider giving it a star!
